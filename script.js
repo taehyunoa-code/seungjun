@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const savedScrollY = window.scrollY || window.pageYOffset || 0;
   document.documentElement.classList.add('typing-active');
   document.body.classList.add('typing-active');
-  document.body.style.top = '-' + savedScrollY + 'px';
+  document.body.style.setProperty('--typing-scroll-top', '-' + savedScrollY + 'px');
 
   first.textContent = '';
   second.textContent = '';
@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', function () {
       window.setTimeout(function () {
         document.body.classList.remove('typing-active');
         document.documentElement.classList.remove('typing-active');
-        document.body.style.top = '';
+        document.body.style.removeProperty('--typing-scroll-top');
         window.scrollTo(0, savedScrollY);
       }, unlockDelay);
     }, finishDelay);
