@@ -12,3 +12,19 @@ section{padding:55px 0 75px}.sectionhead{display:flex;justify-content:space-betw
 @media(max-width:620px){.wrap{width:calc(100% - 32px)}.navin{height:64px}.links{gap:14px;font-size:12px}.brand{font-size:13px}.brand:before{width:23px;height:23px;margin-right:6px}.hero{grid-template-columns:1fr;padding:60px 0 55px;gap:30px}.hero h1{font-size:48px}.hero-art{min-height:260px}.art-frame{width:290px}.home-links,.grid{grid-template-columns:1fr}.card{min-height:150px}.sectionhead{display:block}.sectionhead p{margin-top:5px}.intro-band{grid-template-columns:1fr;gap:16px}.intro-band h2{font-size:28px}.pagehead{padding:60px 0 30px}.pagehead h1{font-size:42px}.photo-grid{grid-template-columns:1fr 1fr}.item{grid-template-columns:1fr;gap:5px}}
 @media(max-width:390px){.links{gap:8px;font-size:11px}.brand{font-size:12px}.hero h1{font-size:42px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* Refined typography and custom wordmark */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap');
+body{font-family:'Manrope','Noto Sans KR',sans-serif;font-size:16px;line-height:1.78;letter-spacing:-.025em}
+.brand{display:flex;align-items:center;gap:11px;font-size:16px;font-weight:800;letter-spacing:.065em}
+.brand:before{content:none}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;background:var(--accent);color:#fff;border-radius:9px;font-size:12px;font-weight:800;letter-spacing:-.04em;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.brand-name{font-family:'Manrope',sans-serif;font-size:15px;letter-spacing:.08em;font-weight:800}
+.brand-dot{color:var(--accent)}
+.hero h1{font-size:clamp(40px,5.8vw,66px);line-height:1.22;letter-spacing:-.065em;font-weight:800}
+.pagehead h1{font-size:clamp(38px,5vw,58px);line-height:1.25;letter-spacing:-.06em}
+.sectionhead h2{font-size:28px;letter-spacing:-.055em}
+.card h3,.item h3{font-size:19px;letter-spacing:-.04em}
+.hero>div:first-child>p:not(.eyebrow),.pagehead>p:not(.eyebrow){font-size:16px;line-height:1.85}
+.links{font-size:14px;letter-spacing:-.02em}
+@media(max-width:620px){.brand{gap:8px}.brand-mark{width:29px;height:29px;border-radius:8px}.brand-name{font-size:13px}.hero h1{font-size:43px;line-height:1.25}.pagehead h1{font-size:39px}.links{font-size:12px}.hero>div:first-child>p:not(.eyebrow),.pagehead>p:not(.eyebrow){font-size:14px}}
