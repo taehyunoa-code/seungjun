@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const profile = document.querySelector('.intro-profile');
   const slogan = document.querySelector('.hero-slogan');
 
-  // Never lock the page scroll; only reset scroll position on load.
+  // Lock scrolling only while the opening typewriter sequence is running.
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.scrollTo(0, 0);
 
@@ -15,6 +15,10 @@ document.addEventListener('DOMContentLoaded', function () {
   const line2 = '저는 노력합니다.';
   const speed = 75;
 
+  document.documentElement.classList.add('typing-active');
+  document.body.classList.add('typing-active');
+  const preventIntroScroll = function (event) { event.preventDefault(); };
+  document.addEventListener('touchmove', preventIntroScroll, { passive: false });
   first.textContent = '';
   second.textContent = '';
   profile.hidden = true;
@@ -51,6 +55,9 @@ document.addEventListener('DOMContentLoaded', function () {
               profile.hidden = false;
               section.classList.remove('typing-only', 'slogan-fading');
               section.classList.add('typing-done');
+              document.documentElement.classList.remove('typing-active');
+              document.body.classList.remove('typing-active');
+              document.removeEventListener('touchmove', preventIntroScroll);
             }, 900);
           }, 700);
         });
