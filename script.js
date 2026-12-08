@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const fadeDuration = 900;
   const unlockDelay = 1250;
 
-  const savedScrollY = window.scrollY || window.pageYOffset || 0;
+  // Start the intro from the top every time the page is loaded or refreshed.\n  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';\n  window.scrollTo(0, 0);\n  const savedScrollY = 0;
   document.documentElement.classList.add('typing-active');
   document.body.classList.add('typing-active');
   document.body.style.setProperty('--typing-scroll-top', '-' + savedScrollY + 'px');
@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', function () {
           document.body.classList.remove('typing-active');
           document.documentElement.classList.remove('typing-active');
           document.body.style.removeProperty('--typing-scroll-top');
-          window.scrollTo(0, savedScrollY);
+          window.scrollTo(0, 0);
         }, unlockDelay);
       }, fadeDuration);
     }, pauseAfterTyping);
