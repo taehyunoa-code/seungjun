@@ -218,3 +218,15 @@ body.typing-active{overflow:hidden;height:100vh}
 .black-intro.typing-done .intro-profile{opacity:1;visibility:visible;transform:translateY(0)}
 .typewriter-caret{color:#fff!important}
 @media(max-width:760px){.black-intro .intro-inner{grid-template-columns:1fr;gap:30px}.black-intro.typing-done .intro-copy{grid-column:1}.intro-profile{justify-self:start}.black-intro .hero-slogan{font-size:clamp(30px,7vw,46px)!important}.profile-row{grid-template-columns:85px 1fr}}
+
+/* Reliable intro sequence and scroll lock */
+html.typing-active,body.typing-active{overflow:hidden!important;height:100vh!important;overscroll-behavior:none!important}
+body.typing-active{position:fixed!important;inset:0!important;width:100%!important}
+.black-intro{min-height:100vh!important;height:100vh!important;overflow:hidden!important;background:#000!important;color:#fff!important}
+.black-intro .intro-inner{display:grid!important;grid-template-columns:1fr 1fr!important;gap:clamp(32px,6vw,90px)!important;align-items:center!important;width:100%!important;max-width:1160px!important;margin:0 auto!important}
+.black-intro .intro-copy{grid-column:1!important;min-width:0!important}
+.black-intro .hero-slogan{font-size:clamp(32px,4.4vw,62px)!important;line-height:1.4!important;min-height:0!important;overflow-wrap:anywhere}
+.black-intro .intro-profile{grid-column:2!important;display:block!important;opacity:0!important;visibility:hidden!important;transform:translateY(18px)!important;transition:opacity .65s ease,transform .65s ease,visibility .65s!important}
+.black-intro.typing-done .intro-profile{opacity:1!important;visibility:visible!important;transform:translateY(0)!important}
+.black-intro.typing-done .intro-inner{grid-template-columns:1fr 1fr!important}
+@media(max-width:760px){.black-intro .intro-inner{grid-template-columns:1fr!important;gap:26px!important}.black-intro .intro-profile{grid-column:1!important}.black-intro .hero-slogan{font-size:clamp(28px,7vw,42px)!important}.black-intro.typing-done{height:auto!important;min-height:100vh!important}}
