@@ -230,3 +230,14 @@ body.typing-active{position:fixed!important;inset:0!important;width:100%!importa
 .black-intro.typing-done .intro-profile{opacity:1!important;visibility:visible!important;transform:translateY(0)!important}
 .black-intro.typing-done .intro-inner{grid-template-columns:1fr 1fr!important}
 @media(max-width:760px){.black-intro .intro-inner{grid-template-columns:1fr!important;gap:26px!important}.black-intro .intro-profile{grid-column:1!important}.black-intro .hero-slogan{font-size:clamp(28px,7vw,42px)!important}.black-intro.typing-done{height:auto!important;min-height:100vh!important}}
+
+/* Initial state: slogan only. Profile appears together with slogan shrinking after typing */
+.black-intro.typing-only .intro-inner{display:flex!important;justify-content:center!important;align-items:center!important}
+.black-intro.typing-only .intro-copy{width:100%!important;max-width:1160px!important;grid-column:auto!important;transition:transform 1s ease,opacity 1s ease!important}
+.black-intro.typing-only .intro-profile{display:none!important;opacity:0!important;visibility:hidden!important}
+.black-intro .intro-copy{transition:transform 1s ease,opacity 1s ease!important}
+.black-intro.typing-done .intro-inner{display:grid!important;grid-template-columns:1fr 1fr!important;gap:clamp(30px,6vw,80px)!important}
+.black-intro.typing-done .intro-copy{transform:scale(.78);transform-origin:left center}
+.black-intro.typing-done .intro-profile{display:block!important;opacity:1!important;visibility:visible!important;transition:opacity 1s ease,transform 1s ease!important}
+.black-intro.typing-only .hero-slogan{font-size:clamp(36px,6vw,76px)!important}
+.black-intro.typing-done .hero-slogan{font-size:clamp(30px,3.8vw,52px)!important}
