@@ -80,17 +80,17 @@ body{font-family:'Manrope','Noto Sans KR',sans-serif;font-size:16px;line-height:
 @media(max-width:620px){.home-hero{padding:58px 0 55px}.hero-tags{margin-top:20px}.profile-section{padding:48px 0 55px}.home-links-featured{grid-template-columns:1fr}.feature-card{min-height:190px;padding:24px}.portfolio-section{padding:50px 0 60px}.values-inner{grid-template-columns:1fr;gap:22px}.values-section{padding:55px 0}.contact-box{display:block;padding:28px}.contact-button{margin-top:25px;width:100%}.footer-inner{display:block}.footer-inner span{display:block}.signature-image{max-width:100px;max-height:32px}}
 
 /* Paperlogy Korean typeface — place the supplied WOFF2 files in /fonts/ */
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 html,body,button,input,textarea,select{font-family:'Paperlogy','Noto Sans KR',sans-serif}
 body{font-size:16px;letter-spacing:-.025em;line-height:1.75}
 h1,h2,h3,h4,strong,.brand,.btn,.contact-button{font-family:'Paperlogy','Noto Sans KR',sans-serif;font-weight:700;letter-spacing:-.045em}
 
 /* Clean rebuilt home layout: black type-in intro, spacious rounded cards */
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-display:swap}
 body{font-family:'Paperlogy','Noto Sans KR',sans-serif}
 .home-page{background:#faf9f6}
 .home-page .nav{background:#faf9f6;border-bottom-color:#e9e7e2}
@@ -147,9 +147,9 @@ body{font-family:'Paperlogy','Noto Sans KR',sans-serif}
 @media(prefers-reduced-motion:reduce){.typing-cursor{animation:none}.reveal{opacity:1;transform:none}}
 
 /* Fix: full-bleed pure black intro, white typewriter text, Paperlogy sitewide */
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!important}
 .black-intro{background:#000!important;color:#fff!important;min-height:100vh;width:100%;margin:0;padding:100px max(24px,calc((100% - 1080px)/2));}
 .intro-overline{color:#aaa!important}.intro-overline span{color:#777!important}
@@ -166,9 +166,9 @@ html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!import
 @media(max-width:760px){.black-intro{min-height:100vh;padding:75px 24px}.black-intro h1{font-size:48px}}
 
 /* Hero slogan only: clean pure-black screen with oversized white Paperlogy */
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!important}
 .black-intro{background:#000!important;color:#fff!important;min-height:100vh;display:flex;align-items:center}
 .black-intro .intro-inner{width:100%;max-width:1120px}
