@@ -323,3 +323,49 @@ body.typing-active{position:fixed!important;top:var(--typing-scroll-top,0px)!imp
 
 /* Remove stale intro scroll-freeze styles; keep page scrolling available */
 html.typing-active,body.typing-active{overflow:auto!important;height:auto!important;position:static!important;touch-action:auto!important}
+
+
+/* Mobile layout polish: safe widths, readable navigation and touch-friendly spacing */
+@media(max-width:620px){
+  html{scroll-padding-top:64px}
+  body{font-size:15px;overflow-x:hidden}
+  .wrap{width:calc(100% - 30px)}
+  .navin{height:auto;min-height:62px;gap:10px;flex-wrap:wrap;padding:10px 0}
+  .brand{flex:0 0 auto;min-height:36px}
+  .links{display:flex;flex:1;justify-content:flex-end;gap:clamp(8px,2.8vw,15px);font-size:12px;white-space:nowrap}
+  .links a{padding:7px 0;min-height:32px;display:inline-flex;align-items:center}
+  .black-intro{padding:24px 18px!important}
+  .black-intro.typing-only{height:100svh!important;height:100vh!important;min-height:100svh!important}
+  .black-intro .intro-inner{width:100%;min-width:0}
+  .black-intro .intro-copy{min-width:0;width:100%}
+  .black-intro .hero-slogan{max-width:100%;font-size:clamp(18px,5.4vw,30px)!important;line-height:1.55!important}
+  #typingLine1{font-size:inherit!important;letter-spacing:-.045em!important}
+  .black-intro.typing-done{height:auto!important;min-height:100svh!important;padding:42px 20px 38px!important}
+  .black-intro.typing-done .intro-inner{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:30px!important}
+  .black-intro.typing-done .intro-copy{width:100%!important;transform:none!important}
+  .black-intro.typing-done .hero-slogan{font-size:clamp(30px,7.2vw,42px)!important;line-height:1.45!important;overflow-wrap:anywhere!important}
+  .black-intro.typing-done .intro-profile{width:100%!important;max-width:none!important;justify-self:auto!important}
+  .profile-credentials li{font-size:13px!important;line-height:1.6!important;padding:11px 3px!important}
+  .profile-contact{min-height:44px!important;padding:11px 17px!important;justify-content:space-between!important;width:100%!important}
+  .pagehead{padding:48px 0 25px}
+  .pagehead h1{font-size:clamp(32px,9vw,42px);overflow-wrap:anywhere}
+  section{padding:38px 0 48px}
+  .photo-grid{gap:9px}
+  .photo{font-size:10px}
+  .item{padding:20px 0}
+  .contact{padding:24px}
+}
+@media(max-width:360px){
+  .wrap{width:calc(100% - 24px)}
+  .navin{gap:5px}
+  .brand-name{font-size:18px}
+  .links{gap:7px;font-size:11px}
+  .black-intro{padding:20px 14px!important}
+  .black-intro .hero-slogan{font-size:17px!important}
+  .black-intro.typing-done{padding:32px 16px!important}
+  .profile-credentials li{font-size:12px!important}
+}
+@media(hover:none){
+  .card:hover,.btn:hover{transform:none;box-shadow:none}
+  a,.btn,.contact-button{-webkit-tap-highlight-color:transparent}
+}
