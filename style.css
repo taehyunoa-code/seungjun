@@ -263,3 +263,19 @@ body.typing-active{position:fixed!important;top:0!important;left:0!important;rig
 .intro-profile[hidden]{display:none!important}
 .black-intro.typing-only .intro-profile{display:none!important}
 .black-intro.typing-done .intro-profile:not([hidden]){display:block!important;opacity:1!important;visibility:visible!important;transform:translateY(0)!important}
+
+
+/* Larger homepage hero slogan and clearer, richer profile intro */
+.black-intro .hero-slogan{font-size:clamp(48px,6.1vw,82px)!important;line-height:1.38!important;letter-spacing:-.055em!important}
+.black-intro.typing-done .hero-slogan{font-size:clamp(38px,4.4vw,60px)!important;line-height:1.4!important}
+.black-intro.typing-done .intro-copy{transform:scale(.88)!important}
+.black-intro .intro-profile{max-width:560px!important}
+.intro-profile h2{font-size:clamp(27px,3vw,36px)!important;line-height:1.35!important;margin-bottom:18px!important;padding-bottom:18px!important;border-bottom:1px solid #777!important}
+.profile-intro-text{font-size:17px!important;line-height:1.8!important;color:#d2d2d2!important;margin:0 0 22px!important}
+.intro-profile .profile-row{grid-template-columns:115px 1fr!important;gap:18px!important;padding:17px 8px!important;font-size:16px!important;line-height:1.65!important;border-bottom:1px solid #444!important}
+.intro-profile .profile-row span{font-size:15px!important;color:#aaa!important}
+.intro-profile .profile-row b{font-size:16px!important;font-weight:500!important;color:#fff!important}
+.profile-contact{display:inline-flex!important;align-items:center!important;gap:28px!important;margin-top:25px!important;padding:13px 20px!important;border:1px solid #777!important;border-radius:30px!important;font-size:15px!important;font-weight:600!important;color:#fff!important;transition:background .2s,border-color .2s!important}
+.profile-contact:hover{background:#fff!important;color:#000!important;border-color:#fff!important}
+.profile-contact span{font-size:20px!important}
+@media(max-width:760px){.black-intro .hero-slogan{font-size:clamp(38px,8vw,56px)!important}.black-intro.typing-done .hero-slogan{font-size:clamp(34px,7vw,48px)!important}.black-intro.typing-done .intro-copy{transform:scale(1)!important}.intro-profile h2{font-size:27px!important}.profile-intro-text{font-size:15px!important}.intro-profile .profile-row{grid-template-columns:90px 1fr!important;padding:13px 5px!important}.intro-profile .profile-row span{font-size:13px!important}.intro-profile .profile-row b{font-size:14px!important}}
