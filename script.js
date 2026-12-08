@@ -5,10 +5,11 @@ document.addEventListener('DOMContentLoaded', function () {
   const profile = document.querySelector('.intro-profile');
   const slogan = document.querySelector('.hero-slogan');
 
-  if (!first || !second || !section || !profile || !slogan) return;
-
+  // Never lock the page scroll; only reset scroll position on load.
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.scrollTo(0, 0);
+
+  if (!first || !second || !section || !profile || !slogan) return;
 
   const line1 = '청소년의 목소리가 닿을 때까지,';
   const line2 = '저는 노력합니다.';
@@ -20,38 +21,36 @@ document.addEventListener('DOMContentLoaded', function () {
   section.classList.add('typing-only');
   section.classList.remove('typing-done', 'slogan-fading');
 
-  function typeText(target, text, done) {
+  function typeText(target, text, callback) {
     let i = 0;
-    const caret = document.createElement('span');
-    caret.className = 'typewriter-caret';
-    caret.textContent = '|';
-    target.appendChild(caret);
-
-    function tick() {
-      if (i < text.length) {
-        caret.insertAdjacentText('beforebegin', text.charAt(i));
-        i++;
-        window.setTimeout(tick, speed);
-      } else {
-        caret.remove();
-        if (done) done();
+    const cursor = document.createElement('span');
+    cursor.className = 'typewriter-caret';
+    cursor.textContent = '|';
+    target.appendChild(cursor);
+    function step() {
+      if (i >= text.length) {
+        cursor.remove();
+        if (callback) callback();
+        return;
       }
+      cursor.insertAdjacentText('beforebegin', text[i]);
+      i += 1;
+      setTimeout(step, speed);
     }
-    tick();
+    step();
   }
 
-  window.setTimeout(function () {
+  setTimeout(function () {
     typeText(first, line1, function () {
-      window.setTimeout(function () {
+      setTimeout(function () {
         typeText(second, line2, function () {
-          window.setTimeout(function () {
+          setTimeout(function () {
             section.classList.add('slogan-fading');
-            window.setTimeout(function () {
+            setTimeout(function () {
               slogan.innerHTML = '<span class="greeting-light">안녕하세요,</span> 이승준입니다!';
               profile.hidden = false;
               section.classList.remove('typing-only', 'slogan-fading');
               section.classList.add('typing-done');
-              window.scrollTo(0, 0);
             }, 900);
           }, 700);
         });
