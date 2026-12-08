@@ -241,3 +241,14 @@ body.typing-active{position:fixed!important;inset:0!important;width:100%!importa
 .black-intro.typing-done .intro-profile{display:block!important;opacity:1!important;visibility:visible!important;transition:opacity 1s ease,transform 1s ease!important}
 .black-intro.typing-only .hero-slogan{font-size:clamp(36px,6vw,76px)!important}
 .black-intro.typing-done .hero-slogan{font-size:clamp(30px,3.8vw,52px)!important}
+
+/* Final intro states: hide profile before JS starts; animate both elements */
+.black-intro.typing-only{height:100vh!important;min-height:100vh!important}
+.black-intro.typing-only .intro-inner{display:flex!important;justify-content:center!important;align-items:center!important}
+.black-intro.typing-only .intro-copy{width:100%!important;max-width:1160px!important;transform:scale(1)!important;opacity:1!important;transition:transform 1.25s cubic-bezier(.22,.61,.36,1),opacity 1.25s ease!important}
+.black-intro.typing-only .intro-profile{display:none!important}
+.black-intro.typing-done .intro-inner{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:center!important}
+.black-intro.typing-done .intro-copy{transform:scale(.72)!important;opacity:1!important;transform-origin:left center!important}
+.black-intro.typing-done .intro-profile{display:block!important;opacity:1!important;visibility:visible!important;transform:translateY(0)!important;transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.22,.61,.36,1)!important}
+html.typing-active,body.typing-active{overflow:hidden!important;overscroll-behavior:none!important;touch-action:none!important}
+body.typing-active{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important}
