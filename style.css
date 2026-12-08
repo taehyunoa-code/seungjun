@@ -187,3 +187,7 @@ html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!import
 .home-page .section-label{display:none!important}
 .home-page .footer-inner span:last-child{display:none!important}
 @media(max-width:620px){.black-intro{padding:24px!important}.black-intro .hero-slogan{font-size:clamp(34px,9vw,50px)!important;line-height:1.5!important}}
+
+/* Typewriter caret follows the actively typed line, not fixed below */
+#typingLine1::after,#typingLine2::after{content:'|';display:inline-block;color:#fff;font-weight:400;animation:cursorblink .8s steps(2,start) infinite;margin-left:3px}
+.black-intro .typing-cursor{display:none!important}
