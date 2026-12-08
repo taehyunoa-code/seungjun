@@ -4,26 +4,71 @@ document.addEventListener('DOMContentLoaded', function () {
   const section = document.querySelector('.black-intro');
   const profile = document.querySelector('.intro-profile');
   const copy = document.querySelector('.intro-copy');
+
   if (!first || !second || !section || !profile || !copy) return;
+
   const text1 = '청소년의 목소리가 닿을 때까지,';
   const text2 = '저는 노력합니다.';
+  const typingDelay = 75;
+  const startDelay = 350;
+  const finishDelay = 250;
+  const unlockDelay = 1250;
+
+  // Lock scrolling before the first character appears, preserving the page position.
+  const savedScrollY = window.scrollY || window.pageYOffset || 0;
+  document.documentElement.classList.add('typing-active');
+  document.body.classList.add('typing-active');
+  document.body.style.top = '-' + savedScrollY + 'px';
+
   first.textContent = '';
   second.textContent = '';
   profile.hidden = true;
   section.classList.add('typing-only');
   section.classList.remove('typing-done');
+
   const cursor = document.createElement('span');
   cursor.className = 'typewriter-caret';
   cursor.textContent = '|';
   first.appendChild(cursor);
-  let i = 0;
-  function lineOne() {
-    if (i < text1.length) { cursor.insertAdjacentText('beforebegin', text1.charAt(i)); i++; window.setTimeout(lineOne, 85); }
-    else { second.appendChild(cursor); i = 0; window.setTimeout(lineTwo, 350); }
+
+  let index = 0;
+
+  function typeFirstLine() {
+    if (index < text1.length) {
+      cursor.insertAdjacentText('beforebegin', text1.charAt(index));
+      index++;
+      window.setTimeout(typeFirstLine, typingDelay);
+      return;
+    }
+
+    second.appendChild(cursor);
+    index = 0;
+    window.setTimeout(typeSecondLine, 300);
   }
-  function lineTwo() {
-    if (i < text2.length) { cursor.insertAdjacentText('beforebegin', text2.charAt(i)); i++; window.setTimeout(lineTwo, 85); }
-    else { cursor.remove(); window.setTimeout(function(){ profile.hidden = false; section.classList.remove('typing-only'); section.classList.add('typing-done'); copy.style.transform = 'scale(.78)'; }, 300); }
+
+  function typeSecondLine() {
+    if (index < text2.length) {
+      cursor.insertAdjacentText('beforebegin', text2.charAt(index));
+      index++;
+      window.setTimeout(typeSecondLine, typingDelay);
+      return;
+    }
+
+    cursor.remove();
+    window.setTimeout(function () {
+      profile.hidden = false;
+      section.classList.remove('typing-only');
+      section.classList.add('typing-done');
+
+      // Release the lock after the slogan/profile transition begins.
+      window.setTimeout(function () {
+        document.body.classList.remove('typing-active');
+        document.documentElement.classList.remove('typing-active');
+        document.body.style.top = '';
+        window.scrollTo(0, savedScrollY);
+      }, unlockDelay);
+    }, finishDelay);
   }
-  window.setTimeout(lineOne, 500);
+
+  window.setTimeout(typeFirstLine, startDelay);
 });
