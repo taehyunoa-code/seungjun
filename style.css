@@ -176,3 +176,14 @@ html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!import
 .black-intro .hero-slogan span{color:#fff!important}
 .black-intro .intro-overline,.black-intro .intro-side-note,.black-intro .intro-desc,.black-intro .intro-link{display:none!important}
 @media(max-width:620px){.black-intro .hero-slogan{font-size:clamp(34px,9vw,48px)!important;line-height:1.5}}
+
+/* Hero typewriter: large, centered white Paperlogy, no decorative microcopy */
+.black-intro{background:#000!important;min-height:100vh!important;display:flex;align-items:center;justify-content:center;padding:8vw!important}
+.black-intro .intro-inner{width:100%;max-width:1160px;margin:0 auto}
+.black-intro .hero-slogan{font-family:'Paperlogy',sans-serif!important;font-size:clamp(40px,7.3vw,92px)!important;line-height:1.4!important;letter-spacing:-.055em!important;font-weight:700!important;color:#fff!important;margin:0!important;min-height:2.8em}
+.black-intro .hero-slogan span{color:#fff!important}
+.black-intro .typing-cursor{display:inline-block;width:3px;height:.8em;background:#fff;margin-left:8px;vertical-align:middle;animation:cursorblink .8s steps(2,start) infinite}
+.black-intro .intro-overline,.black-intro .intro-side-note,.black-intro .intro-desc,.black-intro .intro-link{display:none!important}
+.home-page .section-label{display:none!important}
+.home-page .footer-inner span:last-child{display:none!important}
+@media(max-width:620px){.black-intro{padding:24px!important}.black-intro .hero-slogan{font-size:clamp(34px,9vw,50px)!important;line-height:1.5!important}}
