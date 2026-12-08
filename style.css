@@ -86,3 +86,62 @@ body{font-family:'Manrope','Noto Sans KR',sans-serif;font-size:16px;line-height:
 html,body,button,input,textarea,select{font-family:'Paperlogy','Noto Sans KR',sans-serif}
 body{font-size:16px;letter-spacing:-.025em;line-height:1.75}
 h1,h2,h3,h4,strong,.brand,.btn,.contact-button{font-family:'Paperlogy','Noto Sans KR',sans-serif;font-weight:700;letter-spacing:-.045em}
+
+/* Clean rebuilt home layout: black type-in intro, spacious rounded cards */
+@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+body{font-family:'Paperlogy','Noto Sans KR',sans-serif}
+.home-page{background:#faf9f6}
+.home-page .nav{background:#faf9f6;border-bottom-color:#e9e7e2}
+.home-page .brand:before{content:none}
+.signature-slot{min-width:115px;min-height:36px;display:flex;align-items:center}
+.signature-image{max-width:145px;max-height:42px;width:auto;height:auto;object-fit:contain}
+.signature-hint{display:none}
+.black-intro{min-height:calc(100vh - 76px);background:#101010;color:#f7f7f4;position:relative;display:flex;align-items:center;overflow:hidden;padding:90px max(24px,calc((100% - 1080px)/2))}
+.intro-inner{max-width:850px;position:relative;z-index:1}
+.intro-overline{font-size:12px;letter-spacing:.18em;color:#9c9c96;margin:0 0 38px}
+.intro-overline span{margin-left:18px;color:#777}
+.black-intro h1{font-size:clamp(44px,7vw,86px);line-height:1.23;letter-spacing:-.06em;font-weight:700;margin:0;min-height:2.5em}
+.typing-text{color:#d6e4d7}
+.typing-cursor{display:inline-block;width:3px;height:.85em;background:#d6e4d7;margin-left:8px;vertical-align:-.04em;animation:cursorblink 1s steps(2,start) infinite}
+@keyframes cursorblink{to{visibility:hidden}}
+.intro-desc{max-width:560px;color:#a9aaa5;font-size:16px;line-height:1.9;margin:30px 0 0}
+.intro-link{display:inline-flex;align-items:center;gap:30px;margin-top:35px;padding:14px 18px;border:1px solid #555;border-radius:40px;color:#f4f4ef;font-size:13px;transition:background .2s,border .2s}
+.intro-link:hover{background:#d6e4d7;color:#101010;border-color:#d6e4d7}
+.intro-side-note{position:absolute;right:max(24px,calc((100% - 1080px)/2));bottom:42px;color:#666;font-size:10px;line-height:1.8;letter-spacing:.12em;text-align:right}
+.home-about{padding:100px 0;background:#e8eee7}
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.home-about h2{font-size:clamp(32px,4.5vw,52px);line-height:1.3;letter-spacing:-.06em;margin:0}
+.about-text p{font-size:16px;line-height:1.9;color:#505850;margin:0}
+.text-link{display:inline-block;margin-top:24px;color:#315d48;font-weight:700;font-size:14px}
+.portfolio-section{padding:100px 0 110px}
+.portfolio-section .sectionhead{margin-bottom:35px}
+.portfolio-section .sectionhead h2{font-size:38px}
+.portfolio-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.portfolio-card{min-height:275px;border:0;border-radius:22px;padding:30px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.portfolio-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px #1b2b2015}
+.card-about{background:#f0e5d7}.card-activities{background:#e2e9f2}.card-photos{background:#dce9df}.card-records{background:#eee2e8}
+.card-number{font-size:12px;font-weight:700;letter-spacing:.1em;color:#64645c}
+.card-icon{position:absolute;right:30px;top:22px;font-size:52px;opacity:.25}
+.portfolio-card h3{font-size:29px;letter-spacing:-.05em;margin:36px 0 10px}
+.portfolio-card p{font-size:14px;color:#555b55;margin:0;max-width:380px;line-height:1.8}
+.card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:35px;font-size:11px;letter-spacing:.1em;color:#6d716b}
+.card-bottom b{font-size:19px;color:#202620}
+.home-thought{background:#202721;color:#f5f5ef;padding:90px 0}
+.thought-layout{display:grid;grid-template-columns:.6fr 1fr 1fr;gap:35px;align-items:start}
+.home-thought .section-label{color:#afc7b3;margin:8px 0}
+.home-thought h2{font-size:clamp(28px,4vw,44px);line-height:1.35;letter-spacing:-.06em;margin:0}
+.home-thought .thought-layout>p:last-child{font-size:14px;line-height:1.9;color:#c3cbc2;margin:4px 0}
+.home-contact{padding:90px 0}
+.contact-banner{background:#f0d878;border-radius:24px;padding:50px 55px;display:flex;align-items:center;justify-content:space-between;gap:35px}
+.contact-banner .section-label{color:#6a591f}
+.contact-banner h2{font-size:clamp(28px,4vw,42px);line-height:1.3;letter-spacing:-.06em;margin:0 0 14px}
+.contact-banner p:not(.section-label){color:#625528;font-size:14px;margin:0}
+.contact-banner>a{background:#202721;color:#fff;padding:16px 22px;border-radius:40px;display:flex;gap:30px;align-items:center;font-size:14px;font-weight:700;white-space:nowrap}
+.home-page footer{margin-top:0}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:760px){.black-intro{min-height:calc(100vh - 64px);padding:70px 24px}.intro-side-note{display:none}.intro-desc{font-size:14px}.about-layout{grid-template-columns:1fr;gap:25px}.home-about{padding:65px 0}.portfolio-section{padding:65px 0}.portfolio-cards{gap:14px}.portfolio-card{min-height:230px;padding:24px;border-radius:18px}.portfolio-card h3{font-size:24px;margin-top:30px}.thought-layout{grid-template-columns:1fr;gap:18px}.home-thought{padding:65px 0}.contact-banner{display:block;padding:30px;border-radius:18px}.contact-banner>a{margin-top:25px;justify-content:space-between}.home-contact{padding:60px 0}}
+@media(max-width:520px){.portfolio-cards{grid-template-columns:1fr}.portfolio-card{min-height:205px}.black-intro h1{font-size:45px}.intro-overline{margin-bottom:25px}.intro-desc{margin-top:22px}.home-about h2{font-size:34px}.portfolio-section .sectionhead h2{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.typing-cursor{animation:none}.reveal{opacity:1;transform:none}}
