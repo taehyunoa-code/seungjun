@@ -321,8 +321,10 @@ body.typing-active{position:fixed!important;top:var(--typing-scroll-top,0px)!imp
 .black-intro.typing-done .hero-slogan .greeting-light{font-weight:400!important}
 @media(max-width:760px){.black-intro.typing-done .hero-slogan{font-size:clamp(34px,7.5vw,52px)!important}}
 
-/* Remove stale intro scroll-freeze styles; keep page scrolling available */
-html.typing-active,body.typing-active{overflow:auto!important;height:auto!important;position:static!important;touch-action:auto!important}
+/* Lock page scrolling during the opening animation on desktop and mobile */
+html.typing-active{overflow:hidden!important;height:100%!important;overscroll-behavior:none!important;touch-action:none!important}
+body.typing-active{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;height:100%!important;overflow:hidden!important;touch-action:none!important}
+@media(max-width:620px){html.typing-active,body.typing-active{overflow:hidden!important;touch-action:none!important}.black-intro.typing-only{height:100svh!important;min-height:100svh!important}}
 
 
 /* Mobile layout polish: safe widths, readable navigation and touch-friendly spacing */
