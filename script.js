@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
     window.setTimeout(function () {
       section.classList.add('slogan-fading');
       window.setTimeout(function () {
-        slogan.innerHTML = '안녕하세요, 이승준입니다!';
+        slogan.innerHTML = '<span class="greeting-light">안녕하세요,</span> 이승준입니다!';
         profile.hidden = false;
         section.classList.remove('typing-only', 'slogan-fading');
         section.classList.add('typing-done');
