@@ -191,3 +191,7 @@ html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!import
 /* Typewriter caret follows the actively typed line, not fixed below */
 #typingLine1::after,#typingLine2::after{content:'|';display:inline-block;color:#fff;font-weight:400;animation:cursorblink .8s steps(2,start) infinite;margin-left:3px}
 .black-intro .typing-cursor{display:none!important}
+
+/* Use a real cursor element, toggled between line 1 and line 2 */
+#typingLine1::after,#typingLine2::after{content:none!important}
+.typewriter-caret{display:inline-block;color:#fff;font-family:monospace;font-size:.9em;font-weight:400;line-height:1;animation:cursorblink .8s steps(2,start) infinite;margin-left:3px;vertical-align:.04em}
