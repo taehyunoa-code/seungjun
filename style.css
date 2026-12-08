@@ -145,3 +145,22 @@ body{font-family:'Paperlogy','Noto Sans KR',sans-serif}
 @media(max-width:760px){.black-intro{min-height:calc(100vh - 64px);padding:70px 24px}.intro-side-note{display:none}.intro-desc{font-size:14px}.about-layout{grid-template-columns:1fr;gap:25px}.home-about{padding:65px 0}.portfolio-section{padding:65px 0}.portfolio-cards{gap:14px}.portfolio-card{min-height:230px;padding:24px;border-radius:18px}.portfolio-card h3{font-size:24px;margin-top:30px}.thought-layout{grid-template-columns:1fr;gap:18px}.home-thought{padding:65px 0}.contact-banner{display:block;padding:30px;border-radius:18px}.contact-banner>a{margin-top:25px;justify-content:space-between}.home-contact{padding:60px 0}}
 @media(max-width:520px){.portfolio-cards{grid-template-columns:1fr}.portfolio-card{min-height:205px}.black-intro h1{font-size:45px}.intro-overline{margin-bottom:25px}.intro-desc{margin-top:22px}.home-about h2{font-size:34px}.portfolio-section .sectionhead h2{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.typing-cursor{animation:none}.reveal{opacity:1;transform:none}}
+
+/* Fix: full-bleed pure black intro, white typewriter text, Paperlogy sitewide */
+@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!important}
+.black-intro{background:#000!important;color:#fff!important;min-height:100vh;width:100%;margin:0;padding:100px max(24px,calc((100% - 1080px)/2));}
+.intro-overline{color:#aaa!important}.intro-overline span{color:#777!important}
+.black-intro h1{color:#fff!important;font-size:clamp(48px,7.2vw,90px);line-height:1.28;letter-spacing:-.055em;min-height:2.7em}
+.typing-text{color:#fff!important;white-space:pre-wrap}
+.typing-cursor{background:#fff!important}
+.intro-desc{color:#ccc!important}
+.intro-link{border-color:#666!important;color:#fff!important}
+.intro-link:hover{background:#fff!important;color:#000!important;border-color:#fff!important}
+.intro-side-note{color:#666!important}
+.home-page .nav{background:#000!important;border-color:#222!important}
+.home-page .nav .links,.home-page .nav .brand{color:#fff!important}
+.home-page .nav .links a{color:#ddd!important}
+@media(max-width:760px){.black-intro{min-height:100vh;padding:75px 24px}.black-intro h1{font-size:48px}}
