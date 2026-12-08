@@ -279,3 +279,9 @@ body.typing-active{position:fixed!important;top:0!important;left:0!important;rig
 .profile-contact:hover{background:#fff!important;color:#000!important;border-color:#fff!important}
 .profile-contact span{font-size:20px!important}
 @media(max-width:760px){.black-intro .hero-slogan{font-size:clamp(38px,8vw,56px)!important}.black-intro.typing-done .hero-slogan{font-size:clamp(34px,7vw,48px)!important}.black-intro.typing-done .intro-copy{transform:scale(1)!important}.intro-profile h2{font-size:27px!important}.profile-intro-text{font-size:15px!important}.intro-profile .profile-row{grid-template-columns:90px 1fr!important;padding:13px 5px!important}.intro-profile .profile-row span{font-size:13px!important}.intro-profile .profile-row b{font-size:14px!important}}
+
+
+/* Keep the first slogan phrase together; scale it to fit narrow screens */
+.black-intro .hero-slogan{white-space:normal!important;overflow-wrap:normal!important;word-break:keep-all!important}
+#typingLine1{white-space:nowrap!important;display:inline-block!important;max-width:100%!important}
+@media(max-width:620px){.black-intro .hero-slogan{font-size:clamp(19px,5.2vw,34px)!important;letter-spacing:-.04em!important;line-height:1.5!important}}
