@@ -198,3 +198,23 @@ html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!import
 
 /* Ensure the inline typing caret is visibly rendered */
 .typewriter-caret{color:#fff!important;opacity:1!important;font-size:1em!important;font-weight:400!important;display:inline-block!important;width:auto!important;height:auto!important;visibility:visible!important}
+
+/* Intro: typing lock, then reveal profile layout like user's reference */
+body.typing-active{overflow:hidden;height:100vh}
+.black-intro{background:#000!important;color:#fff!important;min-height:100vh!important;height:100vh;display:flex;align-items:center;justify-content:center;padding:clamp(24px,5vw,70px)!important;transition:min-height .6s ease,height .6s ease}
+.black-intro .intro-inner{width:100%;max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:center}
+.black-intro .intro-copy{grid-column:1/-1;transition:grid-column .6s ease}
+.black-intro .hero-slogan{font-family:'Paperlogy',sans-serif!important;font-size:clamp(34px,5.2vw,64px)!important;line-height:1.45!important;letter-spacing:-.045em!important;font-weight:700!important;color:#fff!important;margin:0!important;min-height:2.8em}
+.black-intro .hero-slogan span{color:#fff!important}
+.intro-profile{opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease,visibility .6s;max-width:470px;width:100%;justify-self:end}
+.intro-profile h2{font-size:clamp(18px,2.1vw,25px);font-weight:500;margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid #777;line-height:1.5}
+.intro-profile h2 strong{font-weight:700}
+.profile-row{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:12px 8px;border-bottom:1px solid #444;font-size:14px;line-height:1.5}
+.profile-row span{color:#bbb}.profile-row b{font-weight:400;color:#fff;overflow-wrap:anywhere}
+.profile-row a{color:#fff;text-decoration:none}.profile-row a:hover{text-decoration:underline}
+.black-intro.typing-done{height:auto;min-height:100vh}
+.black-intro.typing-done .intro-copy{grid-column:1}
+.black-intro.typing-done .hero-slogan{font-size:clamp(30px,4vw,54px)!important;min-height:0}
+.black-intro.typing-done .intro-profile{opacity:1;visibility:visible;transform:translateY(0)}
+.typewriter-caret{color:#fff!important}
+@media(max-width:760px){.black-intro .intro-inner{grid-template-columns:1fr;gap:30px}.black-intro.typing-done .intro-copy{grid-column:1}.intro-profile{justify-self:start}.black-intro .hero-slogan{font-size:clamp(30px,7vw,46px)!important}.profile-row{grid-template-columns:85px 1fr}}
