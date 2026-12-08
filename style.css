@@ -195,3 +195,6 @@ html,body,button,input,textarea,select{font-family:'Paperlogy',sans-serif!import
 /* Use a real cursor element, toggled between line 1 and line 2 */
 #typingLine1::after,#typingLine2::after{content:none!important}
 .typewriter-caret{display:inline-block;color:#fff;font-family:monospace;font-size:.9em;font-weight:400;line-height:1;animation:cursorblink .8s steps(2,start) infinite;margin-left:3px;vertical-align:.04em}
+
+/* Ensure the inline typing caret is visibly rendered */
+.typewriter-caret{color:#fff!important;opacity:1!important;font-size:1em!important;font-weight:400!important;display:inline-block!important;width:auto!important;height:auto!important;visibility:visible!important}
