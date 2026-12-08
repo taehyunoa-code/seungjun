@@ -1,17 +1,29 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const line1 = document.getElementById('typingLine1');
-  const line2 = document.getElementById('typingLine2');
-  const intro = document.querySelector('.black-intro');
+document.addEventListener('DOMContentLoaded', function () {
+  const first = document.getElementById('typingLine1');
+  const second = document.getElementById('typingLine2');
+  const section = document.querySelector('.black-intro');
   const profile = document.querySelector('.intro-profile');
   const copy = document.querySelector('.intro-copy');
-  if (!line1 || !line2 || !intro || !profile || !copy) return;
-  const firstText = '청소년의 목소리가 닿을 때까지,';
-  const secondText = '저는 노력합니다.';
-  line1.textContent = ''; line2.textContent = ''; profile.hidden = true;
-  intro.classList.add('typing-only'); intro.classList.remove('typing-done');
-  const cursor = document.createElement('span'); cursor.className = 'typewriter-caret'; cursor.textContent = '|'; line1.appendChild(cursor);
-  let index = 0;
-  function typeLineOne(){ if(index<firstText.length){cursor.insertAdjacentText('beforebegin',firstText[index++]);setTimeout(typeLineOne,110);}else{line2.appendChild(cursor);index=0;setTimeout(typeLineTwo,450);} }
-  function typeLineTwo(){ if(index<secondText.length){cursor.insertAdjacentText('beforebegin',secondText[index++]);setTimeout(typeLineTwo,110);}else{cursor.remove();setTimeout(()=>{profile.hidden=false;intro.classList.remove('typing-only');intro.classList.add('typing-done');copy.style.transform='scale(.78)';},350);} }
-  setTimeout(typeLineOne,700);
+  if (!first || !second || !section || !profile || !copy) return;
+  const text1 = '청소년의 목소리가 닿을 때까지,';
+  const text2 = '저는 노력합니다.';
+  first.textContent = '';
+  second.textContent = '';
+  profile.hidden = true;
+  section.classList.add('typing-only');
+  section.classList.remove('typing-done');
+  const cursor = document.createElement('span');
+  cursor.className = 'typewriter-caret';
+  cursor.textContent = '|';
+  first.appendChild(cursor);
+  let i = 0;
+  function lineOne() {
+    if (i < text1.length) { cursor.insertAdjacentText('beforebegin', text1.charAt(i)); i++; window.setTimeout(lineOne, 85); }
+    else { second.appendChild(cursor); i = 0; window.setTimeout(lineTwo, 350); }
+  }
+  function lineTwo() {
+    if (i < text2.length) { cursor.insertAdjacentText('beforebegin', text2.charAt(i)); i++; window.setTimeout(lineTwo, 85); }
+    else { cursor.remove(); window.setTimeout(function(){ profile.hidden = false; section.classList.remove('typing-only'); section.classList.add('typing-done'); copy.style.transform = 'scale(.78)'; }, 300); }
+  }
+  window.setTimeout(lineOne, 500);
 });
