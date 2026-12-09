@@ -453,3 +453,7 @@ body.typing-active{position:fixed!important;top:0!important;left:0!important;rig
 .records-page .archive-list article{align-items:start!important}
 .records-page .archive-index{padding-top:6px!important;line-height:1.5!important}
 .records-page .archive-list article>div:nth-child(2){align-self:start!important}
+
+/* Remove optical offsets so archive numbers and text share a clean top baseline */
+.records-page .archive-list h3{margin-top:0!important}
+.records-page .archive-index{padding-top:0!important;line-height:1.8!important}
