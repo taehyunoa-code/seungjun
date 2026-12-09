@@ -377,3 +377,13 @@ body.typing-active{position:fixed!important;top:0!important;left:0!important;rig
 .home-thought .thought-layout{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;gap:22px!important}
 .home-thought .thought-layout h2,.home-thought .thought-layout>p:last-child{width:100%!important;max-width:760px!important;text-align:center!important}
 .home-thought .thought-layout>p:last-child{margin:0 auto!important}
+
+
+/* Mobile homepage: make all below-the-fold sections visible and keep closing statement bold */
+@media(max-width:760px){
+  .home-page .reveal{opacity:1!important;transform:none!important}
+  .home-page .home-thought{padding:65px 0!important;text-align:center!important}
+  .home-page .home-thought .thought-layout{display:block!important;width:calc(100% - 32px)!important}
+  .home-page .home-thought h2{font-size:clamp(30px,8.5vw,48px)!important;line-height:1.35!important;max-width:none!important;text-align:center!important;overflow-wrap:normal!important;word-break:keep-all!important}
+  .home-page .home-thought .thought-layout>p{display:none!important}
+}
