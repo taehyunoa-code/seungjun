@@ -371,3 +371,9 @@ body.typing-active{position:fixed!important;top:0!important;left:0!important;rig
   .card:hover,.btn:hover{transform:none;box-shadow:none}
   a,.btn,.contact-button{-webkit-tap-highlight-color:transparent}
 }
+
+
+/* Center the closing reflection section */
+.home-thought .thought-layout{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;gap:22px!important}
+.home-thought .thought-layout h2,.home-thought .thought-layout>p:last-child{width:100%!important;max-width:760px!important;text-align:center!important}
+.home-thought .thought-layout>p:last-child{margin:0 auto!important}
