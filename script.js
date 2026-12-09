@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const section = document.querySelector('.black-intro');
   const profile = document.querySelector('.intro-profile');
   const slogan = document.querySelector('.hero-slogan');
+  const nav = document.getElementById('siteNav');
 
   // Lock scrolling only while the opening typewriter sequence is running.
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -53,6 +54,7 @@ document.addEventListener('DOMContentLoaded', function () {
             setTimeout(function () {
               slogan.innerHTML = '<span class="greeting-light">안녕하세요,</span> 이승준입니다!';
               profile.hidden = false;
+              if (nav) nav.classList.add('nav-visible');
               section.classList.remove('typing-only', 'slogan-fading');
               section.classList.add('typing-done');
               document.documentElement.classList.remove('typing-active');
