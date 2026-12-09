@@ -448,3 +448,8 @@ body.typing-active{position:fixed!important;top:0!important;left:0!important;rig
 .sub-footer .footer-social a:hover{background:#292b28;color:#fff;border-color:#292b28;transform:translateY(-2px)}
 .sub-footer .footer-social svg{width:19px;height:19px;display:block}
 @media(max-width:700px){.sub-footer .sub-wrap{display:flex;align-items:center;justify-content:space-between}.sub-footer .footer-social a{width:40px;height:40px}}
+
+/* Archive index numbers align with the heading and description block */
+.records-page .archive-list article{align-items:start!important}
+.records-page .archive-index{padding-top:6px!important;line-height:1.5!important}
+.records-page .archive-list article>div:nth-child(2){align-self:start!important}
