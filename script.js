@@ -1,4 +1,20 @@
 document.addEventListener('DOMContentLoaded', function () {
+  // Reveal homepage content as it enters the viewport (desktop and mobile).
+  const revealItems = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealItems.forEach(function (item) { revealObserver.observe(item); });
+  } else {
+    revealItems.forEach(function (item) { item.classList.add('visible'); });
+  }
+
   const first = document.getElementById('typingLine1');
   const second = document.getElementById('typingLine2');
   const section = document.querySelector('.black-intro');
